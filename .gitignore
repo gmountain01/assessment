@@ -1,0 +1,10 @@
+# 올리는 것만 허용: 사이트, 빌드 스크립트, 추가 수집 목차 (조사 보고서는 올리지 않음)
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/build_site.py
+!/docs/
+!/01_자료조사/
+/01_자료조사/*
+!/01_자료조사/toc_extra.jsonl
